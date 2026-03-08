@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sentence-transformers
+scikit-learn
+numpy
+pydantic
+joblib
+streamlit
+requests
+python-dotenv
+plotly
+pandas
+scikit-learn 
+PyPDF2
